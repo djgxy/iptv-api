@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-21 09:04:59,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-22 03:48:07,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -543,6 +543,7 @@ CETV-1,http://[2409:8087:1a15:10d1::35]/ottrrs.hl.chinamobile.com/PLTV/88888888/
 纬来体育,https://hls-gateway.vpstv.net/streams/477026.m3u8
 三立台湾,https://stream1.freetv.fun/san-li-tai-wan-1.ctv
 东森综合,https://hls-gateway.vpstv.net/streams/476987.m3u8
+东森综合,http://ktpremium.world:2095/live/80996723/20332/1003297.ts
 东森超视,https://stream1.freetv.fun/dong-sen-chao-shi-4.m3u8
 东森超视,https://smart.pendy.dpdns.org/Smart.php?id=ettvsuper
 东森超视,https://stream1.freetv.fun/dong-sen-chao-shi-7.ctv
