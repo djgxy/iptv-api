@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 10:22:55,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-25 01:11:55,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -556,6 +556,7 @@ CETV-1,http://[2409:8087:1a15:10d1::35]/ottrrs.hl.chinamobile.com/PLTV/88888888/
 东森超视,https://stream1.freetv.fun/dong-sen-chao-shi-2.m3u8
 东森电影,https://hls-gateway.vpstv.net/streams/476995.m3u8
 东森电影,https://stream1.freetv.fun/dong-sen-dian-ying-8.ctv
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 
 电影频道,#genre#
 CHC动作电影,http://z.b.bkpcp.top/m.php?id=dzdy
